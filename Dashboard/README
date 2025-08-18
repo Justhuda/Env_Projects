@@ -1,2 +1,12 @@
 This Power Bi dashboard visualises and communicates global air quality patterns between 2010 to 2019, using data from the World Health Organisation.
 The aim is to identify pollution trends and high risk countries to support evidence-based environmental decision making
+
+**Key Features Include**
+- **Map View**: Displays average PM2.5 levels by country.
+- **Top 10 Polluted Countries**: Bar chart highlights highest PM2.5 countries in the latest year.
+- **Box Plot by Year**: Shows PM2.5 distributions and trends over time.
+- **Slicer Interaction**: Allows filtering by year to dynamically update visuals.
+
+**Tools Used**
+Microsft Excel (data cleaning)
+Power Bi (data analysis and visualisation)
